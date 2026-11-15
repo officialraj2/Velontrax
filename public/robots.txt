@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://velontra.com/sitemap.xml
+Sitemap: https://velontrax.com/sitemap.xml
